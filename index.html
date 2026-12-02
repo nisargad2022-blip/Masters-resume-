@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional résumé of Nisarga D, MBA graduate.">
+  <title>Nisarga D | MBA Résumé</title>
+  <style>
+    :root {
+      --ink: #17243a;
+      --muted: #5d6b7d;
+      --accent: #2463a6;
+      --accent-soft: #eaf2fb;
+      --line: #dce4ee;
+      --paper: #ffffff;
+      --bg: #eef2f7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 32px 18px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .resume {
+      width: min(900px, 100%);
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: 0 12px 36px rgba(23, 36, 58, .10);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    header {
+      padding: 42px 52px 34px;
+      color: white;
+      background: linear-gradient(120deg, #172f50, #285f91);
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: clamp(2rem, 5vw, 2.65rem);
+      line-height: 1.15;
+      letter-spacing: .04em;
+    }
+    .headline {
+      margin: 0 0 14px;
+      color: #dceafb;
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: .04em;
+    }
+    .contact { margin: 0; color: #f0f5fc; }
+    .contact a { color: white; text-decoration: underline; text-underline-offset: 3px; }
+    main { padding: 14px 52px 42px; }
+    section { padding: 22px 0 18px; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 {
+      margin: 0 0 13px;
+      color: var(--accent);
+      font-size: .88rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    p { margin: 0 0 10px; }
+    .summary { max-width: 760px; color: #34445a; font-size: 1.02rem; }
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .skill-card {
+      padding: 14px 16px;
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 5px;
+    }
+    .skill-card h3 {
+      margin: 0 0 5px;
+      font-size: .92rem;
+      color: var(--ink);
+    }
+    .skill-card p { margin: 0; color: #43536a; }
+    .entry { margin: 0 0 18px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .meta { margin: 2px 0 7px; color: var(--muted); }
+    ul { margin: 7px 0 0; padding-left: 21px; }
+    li { margin: 4px 0; padding-left: 2px; }
+    .education-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .education-item {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+    }
+    .education-item h3 { margin: 0 0 4px; font-size: 1rem; }
+    .education-item p { margin: 2px 0; color: var(--muted); }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      display: inline-block;
+      padding: 5px 11px;
+      border: 1px solid #cbd9e8;
+      border-radius: 999px;
+      color: #344c68;
+      background: #f8fbff;
+      font-size: .9rem;
+    }
+    .declaration { color: #43536a; }
+    .actions {
+      width: min(900px, 100%);
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    button {
+      border: 0;
+      border-radius: 7px;
+      padding: 11px 17px;
+      background: var(--accent);
+      color: white;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    button:hover { background: #194d85; }
+    a { color: var(--accent); }
+    @media (max-width: 640px) {
+      body { padding: 12px 8px; }
+      header { padding: 30px 24px 25px; }
+      main { padding: 8px 24px 28px; }
+      .skill-grid, .education-list { grid-template-columns: 1fr; }
+      section { padding: 19px 0 16px; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      body { padding: 0; background: white; font-size: 10.5pt; }
+      .actions { display: none !important; }
+      .resume { width: 100%; box-shadow: none; border-radius: 0; }
+      header { padding: 25px 32px 21px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      main { padding: 5px 32px 20px; }
+      section { break-inside: avoid; padding: 14px 0 12px; }
+      .skill-card, .tag, .education-item { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="actions">
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="resume">
+    <header>
+      <h1>NISARGA D</h1>
+      <p class="headline">MBA Graduate</p>
+      <p class="contact">
+        <a href="mailto:nisargad2022@gmail.com">nisargad2022@gmail.com</a>
+      </p>
+    </header>
+
+    <main>
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Professional Summary</h2>
+        <p class="summary">
+          Motivated MBA graduate with a strong academic background and a passion for business
+          management and organizational growth. Equipped with knowledge of strategic planning,
+          market analysis, project management, and team collaboration. Quick learner with strong
+          interpersonal and analytical skills, eager to apply business expertise and contribute
+          effectively to a forward-thinking organization.
+        </p>
+      </section>
+
+      <section aria-labelledby="competencies-heading">
+        <h2 id="competencies-heading">Core Competencies &amp; Technical Skills</h2>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <h3>Core Competencies</h3>
+            <p>Time Management · Problem Solving · Quick Learning · Team Work</p>
+          </div>
+          <div class="skill-card">
+            <h3>Technical Skills</h3>
+            <p>Accounting · Goods and Service Tax · Basic Computer Knowledge · Tally</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Work Experience &amp; Internships</h2>
+        <p>No employment or internship experience was listed in the supplied résumé.</p>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Project</h2>
+        <div class="entry">
+          <p class="entry-title">Analysis of Financial Performance of Primary Agricultural Society</p>
+          <p class="meta">February – March 2025</p>
+          <ul>
+            <li>Conducted financial performance analysis for the society covering 2020–2024.</li>
+            <li>Evaluated key financial indicators to assess profitability and growth.</li>
+            <li>Suggested recommendations to improve financial efficiency and member benefit.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="education-list">
+          <div class="education-item">
+            <h3>Master of Business Administration</h3>
+            <p>Jawaharlal Nehru New College of Engineering, Shimoga</p>
+            <p><strong>CGPA:</strong> 8.5</p>
+          </div>
+          <div class="education-item">
+            <h3>Bachelor of Commerce</h3>
+            <p>Government First Grade College, Thirthahalli</p>
+            <p><strong>CGPA:</strong> 9.43</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading">Certifications</h2>
+        <ul>
+          <li>Diploma in Computer Application (1 May 2024 – 28 October 2024)</li>
+          <li>NPTEL – Soft Skill Development</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="additional-heading">
+        <h2 id="additional-heading">Additional Information</h2>
+        <p><strong>Languages:</strong> Kannada, English</p>
+      </section>
+
+      <section aria-labelledby="declaration-heading">
+        <h2 id="declaration-heading">Declaration</h2>
+        <p class="declaration">
+          I hereby declare that the information provided above is true and correct to the best
+          of my knowledge and belief.
+        </p>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
